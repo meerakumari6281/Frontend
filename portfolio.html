@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portfolio</title>
+    <style>
+        *{
+            padding: 0px;
+            margin: 30px;
+        }
+        header{
+            background-color: white;
+            padding: 20px;
+            margin:0 ;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #add;
+        }
+        .hero{
+           text-align: center;
+            padding: 70px 20px;
+            background: #05276d;
+            color: white;
+        }
+        .hero h1{
+            font-size: 42px;
+        }
+        .hero p{
+            margin-top: 10px;
+        }
+        .btn{
+            margin-top: 20px;
+            padding:12px;
+            border:2px solid #0057ff;
+            background: white;
+            color: #0057ff;
+            font-weight: "hold";
+            border-radius: 15px;
+        }
+        .skills{
+            display: flex;
+            padding:2px;
+
+        }
+        .s{
+            border-radius: 10px;
+            background-color: gray;
+            padding: 5px;
+            border:2px solid black;
+            
+
+        }
+
+        .p{
+            display: flex;
+            gap: 10px;
+        }
+        .c{
+            border: 2px solid black;
+            width: 18vw;
+            height: 20vw;
+            border-radius: 10px;
+        }
+        .m{
+            height: 25px;
+            border-radius: 15px;
+
+            border: solid green
+            
+        }
+        .pp{
+            display: flex;
+        }
+        .f{
+            border: 2px solid black;
+            height: 15vw;
+            width: 100vw;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h2 id="StudentName">StudentName</h2>
+        <nav>
+        <a href="#About">About</a>
+        <a href="#Skills">Skills</a>
+        <a href="Projects">Projects</a>
+        <a href="Contact">Contact</a>
+        </nav>
+        </header>
+        
+
+        <div class="hero">
+            <h1 id="mainTitle">Your name</h1>
+            <p id="roleText">B.Tech 2nd Year | Aspiring Full-Stack Developer</p>
+            <button class="btn" onclick="updateIntro()">Update Intro</button>
+            <a href="https://tse2.mm.bing.net/th/id/OIP.vY9Ai792rwWI16jfbYhgRwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3">
+                <button class="btn"onclick="Download Resume()">Download Resume</button>
+            </a>
+        </div>
+            <h4 id="title">About Me</h4>
+        <hr>
+        <p>I am a B.Tech 2nd Year Computer Science student interested in web development. I enjoy building websites using core web technologies;</p>
+        </div>
+        <div>
+            <div class="container1">
+                <h4 id="title2">Technical Skills</h4>
+            
+<hr>
+<div class="skills">
+    <p class="s">HTML</p>&nbsp;&nbsp;
+    <p class="s">CSS</p>&nbsp;&nbsp;
+    <p class="s">Java </p>&nbsp;&nbsp;
+    <p class="s">Python</p>&nbsp;&nbsp;
+    <p class="s">JS</p>&nbsp;&nbsp;
+</div>
+
+    
+
+<h2 id="title">Projects</h2>
+<hr>
+<section class="project">
+    <div class="p">
+        <div class="c">
+            <h2>Student Portfolio</h2>
+            <p>Personal Portfolio websites using  HTML, CSS and JavaScript.</p>
+            <button class="m" onclick="project1()">View</button>
+    </div>
+    <div class="c">
+        <h2>JS Calculator</h2>
+        <p>Calculator using DOM events and functions.</p>
+        <button class="m" onclick="project2()">View</button>
+        
+    </div>
+    <div class="c">
+        <h2>Student Result App</h2>
+        <p>Marks calculation and grade display</p>
+        <button class="m" onclick="project3()">View</button>
+
+        </div>
+    </div>
+</div>
+<h2>Contact Details</h2>
+<hr>
+    <div class="pp">
+        <div class="f">
+        <p><b>Email:</b> meerakumari@gmail.com</p>
+        <p><b>Phone:</b> +91 9160285580</p>
+        <p><b>Location:</b> Andhra pradesh, India</p>
+        <p><b>GitHub:</b> meerakumari6281</p>
+        </div>
+    </div>
+
+
+<script>
+        function project1(){
+            window.open("pj1.html")
+        }
+        function project2(){
+            window.open("Hello.html")
+        }
+        function project3(){
+            window.open("meera.html")
+        }
+
+        function updateIntro(){
+            document.getElementById("roleText").innerHTML = "Frontend Developer | Passionate Learner";
+            document.getElementById("aboutText").innerHTML = "This portfolio shows my skills"
+        }
+</script>
+    
+</body>
+</html>
